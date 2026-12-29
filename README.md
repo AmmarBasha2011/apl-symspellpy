@@ -1,3 +1,5 @@
+Last updated: 2026-12-05
+
 # مكتبة symspellpy للغة APL
 
 مكتبة symspellpy للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `symspellpy`.
